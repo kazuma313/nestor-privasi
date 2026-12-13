@@ -43,7 +43,7 @@
 <main>
   <p class="merek">NESTOR</p>
   <h1>Kebijakan Privasi</h1>
-  <p class="meta">Berlaku untuk aplikasi Android <strong>NESTOR</strong> (paket <code>id.nestor.nestor_mobile</code>), versi pencatatan di HP. Diperbarui 6 Desember 2026.</p>
+  <p class="meta">Berlaku untuk aplikasi Android <strong>NESTOR</strong> (paket <code>id.nestor.nestor_mobile</code>), versi pencatatan di HP. Diperbarui 13 Desember 2026.</p>
 
   <p class="ringkas">
     NESTOR tidak membuat akun, tidak mengumpulkan data pribadi, dan tidak mengirim catatan
@@ -61,6 +61,10 @@
     <li><strong>Harga pasar</strong>, bila Anda menyalakannya — daftar aset yang Anda pantau, jumlah
       yang Anda isi untuk tiap aset, mata uang pembanding yang Anda pilih, dan harga terakhir yang
       diambil.</li>
+    <li><strong>Pengingat mencatat</strong>, bila Anda menyalakannya — jam pengingat dan jadwal notifikasi
+      untuk tujuh hari ke depan.</li>
+    <li><strong>Keadaan cadangan</strong> — kapan cadangan terakhir disimpan dan berapa catatan saat itu,
+      supaya aplikasi bisa mengingatkan Anda mencadangkan catatan baru.</li>
   </ul>
   <p>
     Semuanya tersimpan di penyimpanan pribadi aplikasi dan tidak dapat dibaca oleh NESTOR,
@@ -102,9 +106,12 @@
     <li>Tidak terhubung ke rekening bank dan tidak dapat memindahkan uang.</li>
   </ul>
   <p>
-    Satu-satunya izin yang diminta adalah <strong>akses internet</strong>, dan ia dipakai hanya
-    untuk memuat gambar pratinjau video, membuka tautan di bawah ini, dan mengambil harga pasar
-    bila Anda menyalakannya.
+    Aplikasi memakai empat izin Android. <strong>Akses internet</strong>, untuk memuat gambar
+    pratinjau video, membuka tautan di bawah ini, dan mengambil harga pasar bila Anda
+    menyalakannya. <strong>Notifikasi</strong>, yang baru diminta saat Anda menyalakan pengingat
+    mencatat (lihat di bawah). <strong>Berjalan saat HP dinyalakan</strong> dan <strong>getar</strong>,
+    yang diberikan Android tanpa bertanya dan hanya dipakai pengingat itu: untuk memulihkan
+    jadwalnya setelah HP dinyalakan ulang dan untuk getar notifikasinya.
   </p>
 
   <h2>Konten dari pihak ketiga</h2>
@@ -122,8 +129,8 @@
 
   <h2>Harga pasar (bila Anda menyalakannya)</h2>
   <p>
-    Harga kripto, saham, indeks, dan kurs <strong>mati</strong> sampai Anda menyalakannya di dasbor atau
-    di tab Akun. Setelah menyala, aplikasi meminta harga langsung dari HP Anda ke tiga layanan:
+    Harga kripto, saham, indeks, dan kurs <strong>mati</strong> sampai Anda menyalakannya di layar Pasar
+    (dari Beranda atau Portofolio) atau di tab Akun. Setelah menyala, aplikasi meminta harga langsung dari HP Anda ke tiga layanan:
   </p>
   <ul>
     <li><strong>Indodax</strong> (indodax.com) untuk harga kripto. Yang diminta adalah daftar harga
@@ -143,6 +150,15 @@
   <p>
     Memilih <em>Mati</em> di Akun → Harga pasar menghentikan semua permintaan itu dan menghapus harga
     yang tersimpan di HP.
+  </p>
+
+  <h2>Pengingat mencatat (bila Anda menyalakannya)</h2>
+  <p>
+    Pengingat <strong>mati</strong> sampai Anda menyalakannya di Beranda atau di tab Akun. Setelah menyala,
+    aplikasi menjadwalkan satu notifikasi tiap malam di HP Anda sendiri. Jadwal dan notifikasinya
+    dibuat oleh Android di perangkat: tidak ada server, layanan notifikasi, atau pihak lain yang
+    terlibat, dan tidak ada data yang dikirim. Untuk itu aplikasi meminta izin notifikasi, dan
+    memulihkan jadwalnya saat HP dinyalakan ulang. Mematikan pengingat menghapus semua jadwalnya.
   </p>
 
   <h2>Anak-anak</h2>
