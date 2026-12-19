@@ -43,7 +43,7 @@
 <main>
   <p class="merek">NESTOR</p>
   <h1>Kebijakan Privasi</h1>
-  <p class="meta">Berlaku untuk aplikasi Android <strong>NESTOR</strong> (paket <code>id.nestor.nestor_mobile</code>), versi pencatatan di HP. Diperbarui 14 Desember 2026.</p>
+  <p class="meta">Berlaku untuk aplikasi Android <strong>NESTOR</strong> (paket <code>id.nestor.nestor_mobile</code>), versi pencatatan di HP. Diperbarui 19 Desember 2026.</p>
 
   <p class="ringkas">
     NESTOR tidak membuat akun, tidak mengumpulkan data pribadi, dan tidak mengirim catatan
@@ -61,10 +61,12 @@
     <li><strong>Harga pasar</strong>, bila Anda menyalakannya — daftar aset yang Anda pantau, jumlah
       yang Anda isi untuk tiap aset, mata uang pembanding yang Anda pilih, dan harga terakhir yang
       diambil.</li>
-    <li><strong>Pengingat mencatat</strong>, bila Anda menyalakannya — jam pengingat dan jadwal notifikasi
-      untuk tujuh hari ke depan.</li>
+    <li><strong>Pengingat mencatat</strong>, bila Anda menyalakannya — jam pengingat, bunyi yang Anda pilih,
+      dan jadwal notifikasi untuk dua minggu ke depan.</li>
     <li><strong>Keadaan cadangan</strong> — kapan cadangan terakhir disimpan dan berapa catatan saat itu,
       supaya aplikasi bisa mengingatkan Anda mencadangkan catatan baru.</li>
+    <li><strong>Penanda pembaruan</strong> — tanggal terakhir Google Play menawarkan pembaruan, supaya
+      tawarannya tidak muncul lebih dari sekali sehari (lihat &ldquo;Pembaruan aplikasi&rdquo; di bawah).</li>
   </ul>
   <p>
     Semuanya tersimpan di penyimpanan pribadi aplikasi dan tidak dapat dibaca oleh NESTOR,
@@ -162,6 +164,45 @@
     dibuat oleh Android di perangkat: tidak ada server, layanan notifikasi, atau pihak lain yang
     terlibat, dan tidak ada data yang dikirim. Untuk itu aplikasi meminta izin notifikasi, dan
     memulihkan jadwalnya saat HP dinyalakan ulang. Mematikan pengingat menghapus semua jadwalnya.
+  </p>
+  <p>
+    Di Akun ada tombol <strong>Tes pengingat</strong> yang menjadwalkan satu notifikasi tes di HP Anda
+    dan membuka halaman pengaturan notifikasi atau Info aplikasi milik Android. Aplikasi hanya
+    <em>membaca</em> apakah NESTOR dibatasi di pengaturan baterai; tidak ada izin tambahan dan
+    tidak ada data yang dikirim.
+  </p>
+  <p>
+    Bunyi pengingat bisa dipilih di Akun: <strong>Bunyi NESTOR</strong> (denting pendek yang sudah ada di
+    dalam aplikasi, tidak diunduh), <strong>nada notifikasi bawaan HP</strong>, atau <strong>tanpa bunyi</strong>.
+    Memilih sebuah bunyi memutarnya sebentar sebagai contoh. Aplikasi hanya <em>membaca</em> apakah HP sedang senyap,
+    bergetar saja, bervolume notifikasi nol, atau dalam mode Jangan ganggu, supaya bisa memberi tahu bahwa
+    bunyinya tak akan terdengar; tidak ada izin tambahan dan tidak ada data yang dikirim.
+  </p>
+
+  <h2>Widget layar utama (bila Anda memasangnya)</h2>
+  <p>
+    NESTOR menyediakan satu widget, <strong>Catat cepat</strong>, yang bisa Anda pasang di layar utama HP.
+    Isinya hanya tiga tombol: Pengeluaran, Pemasukan, dan Tabungan. Mengetuk satu tombol membuka NESTOR di
+    formulir catat dengan jenis itu terpilih. Widget <strong>tidak menampilkan nominal atau catatan Anda</strong>,
+    tidak membaca data aplikasi, tidak memperbarui diri lewat internet, dan tidak memerlukan izin tambahan.
+    Aplikasi hanya menanyakan ke Android apakah widgetnya sudah terpasang, supaya baris di Akun menunjukkan
+    keadaannya. Melepas widget dari layar utama tidak mengubah catatan Anda.
+  </p>
+
+  <h2>Pembaruan aplikasi</h2>
+  <p>
+    Saat dibuka, NESTOR menanyakan ke aplikasi <strong>Google Play</strong> di HP Anda apakah ada
+    versi yang lebih baru, memakai fitur resmi &ldquo;pembaruan dalam aplikasi&rdquo; dari Google.
+    Yang bertanya dan mengunduh adalah Google Play, bukan server NESTOR, dan Anda selalu diminta
+    menyetujui dulu sebelum apa pun diunduh. NESTOR tidak mengirim catatan, jumlah uang, atau data
+    apa pun tentang Anda untuk keperluan ini, dan fitur ini tidak menambah izin Android.
+  </p>
+  <p>
+    Menurut dokumentasi Google untuk fitur ini, Google Play memakai versi aplikasi dan keterangan
+    perangkat untuk menentukan apakah ada pembaruan dan seberapa besar ukurannya. Data itu ditangani
+    oleh Google Play menurut Ketentuan Layanan Google Play dan kebijakan privasi Google, bukan oleh
+    NESTOR. Catatan Anda tetap di HP saat pembaruan dipasang. Pada aplikasi yang tidak dipasang dari
+    Google Play, fitur ini tidak berbuat apa-apa.
   </p>
 
   <h2>Anak-anak</h2>
