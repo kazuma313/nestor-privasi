@@ -43,7 +43,7 @@
 <main>
   <p class="merek">NESTOR</p>
   <h1>Kebijakan Privasi</h1>
-  <p class="meta">Berlaku untuk aplikasi Android <strong>NESTOR</strong> (paket <code>id.nestor.nestor_mobile</code>), versi pencatatan di HP. Diperbarui 25 Desember 2026.</p>
+  <p class="meta">Berlaku untuk aplikasi Android <strong>NESTOR</strong> (paket <code>id.nestor.nestor_mobile</code>), versi pencatatan di HP. Diperbarui 26 Desember 2026.</p>
 
   <p class="ringkas">
     NESTOR tidak membuat akun, tidak mengumpulkan data pribadi, dan tidak mengirim catatan
@@ -53,14 +53,14 @@
   <h2>Yang tersimpan di perangkat Anda</h2>
   <ul>
     <li><strong>Catatan keuangan Anda</strong> — pemasukan dan pengeluaran harian (beserta tanggalnya),
-      anggaran, aset, utang, dan catatan bebas yang Anda tulis sendiri. Aplikasi dibuka kosong;
+      anggaran, aset, utang, harga belanja, dan catatan bebas yang Anda tulis sendiri. Aplikasi dibuka kosong;
       tidak ada data contoh.</li>
     <li><strong>Nama</strong>, bila Anda mengisinya di tab Akun.</li>
     <li><strong>Pengaturan kecil</strong> — pilihan tema, cara menulis nominal, dan penanda bahwa halaman
       pembuka sudah dilihat.</li>
     <li><strong>Harga pasar</strong>, bila Anda menyalakannya — daftar aset yang Anda pantau, jumlah
-      yang Anda isi untuk tiap aset, mata uang pembanding yang Anda pilih, dan harga terakhir yang
-      diambil.</li>
+      yang Anda isi untuk tiap aset, mata uang pembanding dan provinsi yang Anda pilih, serta harga
+      dan angka ekonomi terakhir yang diambil.</li>
     <li><strong>Pengingat mencatat</strong>, bila Anda menyalakannya — jam pengingat, bunyi yang Anda pilih
       (bila Anda memilih satu nada dari daftar nada HP: alamat dan nama nada itu), dan jadwal
       notifikasi untuk dua minggu ke depan.</li>
@@ -108,8 +108,8 @@
   </ul>
   <p>
     Aplikasi memakai empat izin Android. <strong>Akses internet</strong>, untuk memuat gambar
-    pratinjau video, membuka tautan di bawah ini, dan mengambil harga pasar bila Anda
-    menyalakannya. <strong>Notifikasi</strong>, yang baru diminta saat Anda menyalakan pengingat
+    pratinjau video, membuka tautan di bawah ini, dan mengambil harga pasar serta angka ekonomi
+    bila Anda menyalakannya. <strong>Notifikasi</strong>, yang baru diminta saat Anda menyalakan pengingat
     mencatat (lihat di bawah). <strong>Berjalan saat HP dinyalakan</strong> dan <strong>getar</strong>,
     yang diberikan Android tanpa bertanya dan hanya dipakai pengingat itu: untuk memulihkan
     jadwalnya setelah HP dinyalakan ulang dan untuk getar notifikasinya.
@@ -130,30 +130,39 @@
 
   <h2>Harga pasar (bila Anda menyalakannya)</h2>
   <p>
-    Harga kripto, saham, indeks, dan kurs <strong>mati</strong> sampai Anda menyalakannya di layar Pasar
-    (dari Beranda atau Portofolio) atau di tab Akun. Setelah menyala, aplikasi meminta harga langsung dari HP Anda ke tiga layanan:
+    Harga kripto, saham, indeks, kurs, dan pangan, serta pembaruan angka ekonomi, <strong>mati</strong> sampai
+    Anda menyalakannya di layar Pasar (dari Beranda atau Portofolio), di layar Ekonomi &amp; strategi, atau di
+    tab Akun. Setelah menyala, aplikasi memintanya langsung dari HP Anda ke lima layanan:
   </p>
   <ul>
     <li><strong>Indodax</strong> (indodax.com) untuk harga kripto. Yang diminta adalah daftar harga
       yang sama untuk semua orang.</li>
     <li><strong>Yahoo Finance</strong> (finance.yahoo.com) untuk harga saham dan indeks. Yang dikirim
       adalah kode aset yang Anda pantau atau catat di Portofolio dengan <em>Ikuti harga pasar</em>,
-      misalnya BBCA.JK atau ^JKSE, dan kata yang Anda ketik saat mencari saham.</li>
+      misalnya BBCA.JK atau ^JKSE, dan kata yang Anda ketik saat mencari saham. Harga bahan baku dunia
+      (kakao, kopi, gandum, dan sejenisnya) diminta dengan kode yang sama untuk semua orang.</li>
     <li><strong>Frankfurter</strong> (frankfurter.dev) untuk kurs acuan Bank Sentral Eropa. Yang diminta
       adalah kurs pada rentang tanggal tertentu, sama untuk semua orang. Untuk kartu <em>Rupiah vs dolar</em>
       dan nilai Portofolio dalam dolar, aplikasi meminta riwayat kurs lima tahun terakhir dengan kode mata
       uangnya saja (misalnya USD); tanggal dan jumlah setoran Tabungan Anda tidak dikirim, karena
       perbandingannya dihitung di HP.</li>
+    <li><strong>Bank Indonesia</strong> (bi.go.id) untuk harga pangan, inflasi, dan bunga acuan. Bila Anda
+      memilih satu provinsi di Harga pangan, yang dikirim adalah nomor provinsi itu; selebihnya sama untuk
+      semua orang. Provinsi itu Anda pilih sendiri dari daftar; aplikasi tidak membaca lokasi HP.</li>
+    <li><strong>Kementerian Ketenagakerjaan</strong> (satudata.kemnaker.go.id) untuk jumlah lowongan,
+      pencari kerja, dan PHK. Yang diminta sama untuk semua orang.</li>
   </ul>
   <p>
-    Catatan keuangan, nama, jumlah aset, dan modal yang Anda isi <strong>tidak pernah dikirim</strong>;
-    nilai aset dihitung di HP. Permintaan itu tidak memuat akun, kunci, atau penanda apa pun tentang Anda,
+    Catatan keuangan, nama, jumlah aset, modal, dan harga belanja yang Anda isi <strong>tidak pernah
+    dikirim</strong>; nilai aset, penilaian murah atau mahal, dan strategi di layar Ekonomi &amp; strategi
+    dihitung di HP. Permintaan itu tidak memuat akun, kunci, atau penanda apa pun tentang Anda,
     tetapi seperti situs mana pun, layanan tersebut dapat melihat alamat IP perangkat Anda. Di sana
     berlaku kebijakan privasi masing-masing layanan.
   </p>
   <p>
-    Memilih <em>Mati</em> di Akun → Harga pasar menghentikan semua permintaan itu dan menghapus harga
-    yang tersimpan di HP.
+    Mematikan <em>Harga pasar</em> di tab Akun menghentikan semua permintaan itu dan menghapus harga, angka
+    ekonomi, dan pilihan provinsi yang tersimpan di HP. Layar Ekonomi &amp; strategi lalu kembali memakai angka
+    yang ikut terpasang bersama aplikasi. Harga belanja yang Anda catat sendiri tidak ikut terhapus.
   </p>
 
   <h2>Pengingat mencatat (bila Anda menyalakannya)</h2>
